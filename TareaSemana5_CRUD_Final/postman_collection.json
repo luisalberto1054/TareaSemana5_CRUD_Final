@@ -1,0 +1,82 @@
+{
+  "info": {
+    "name": "TareaSemana5_API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"username\":\"admin\",\"password\":\"Admin123!\"}"
+        },
+        "url": {
+          "raw": "https://localhost:7248/api/login",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7248",
+          "path": [
+            "api",
+            "login"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get productos",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "https://localhost:7248/api/productos",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7248",
+          "path": [
+            "api",
+            "productos"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create producto (requires auth)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\":\"Mesa\",\"descripcion\":\"Mesa de madera\",\"precio\":25.5,\"stock\":10}"
+        },
+        "url": {
+          "raw": "https://localhost:7248/api/productos",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7248",
+          "path": [
+            "api",
+            "productos"
+          ]
+        }
+      }
+    }
+  ]
+}

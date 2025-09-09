@@ -1,0 +1,23 @@
+### Login
+POST https://localhost:7248/api/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "Admin123!"
+}
+
+### Get products
+GET https://localhost:7248/api/productos
+
+### Create product (requires cookies + XSRF header)
+POST https://localhost:7248/api/productos
+Content-Type: application/json
+X-XSRF-TOKEN: {{XSRF-TOKEN}}
+
+{
+  "nombre": "Mesa",
+  "descripcion": "Mesa madera",
+  "precio": 30.5,
+  "stock": 5
+}
